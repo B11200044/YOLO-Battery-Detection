@@ -1,0 +1,6 @@
+path: .  # 當前目錄
+train: data/train/images
+val: data/valid/images
+
+nc: 2
+names: ['round', 'box']
